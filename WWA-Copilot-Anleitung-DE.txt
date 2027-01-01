@@ -1,0 +1,228 @@
+WWA CO-PILOT DELUXE VON OE5GTE 0.7 | WINDOWS 11
+========================================
+
+SPRACHE / LANGUAGE
+- Rechts oben bei Sprache / Language kannst du Deutsch, English, 简体中文,
+  हिन्दी, Español oder العربية auswählen. Das Programm startet anschließend
+  automatisch in dieser Sprache neu. Es ist kein neuer Download nötig.
+- Die Sprachauswahl bleibt dauerhaft gespeichert. Die Ranglistenfilter,
+  Rufzeichen, Länder und QSO-Markierungen ändern sich beim Sprachwechsel nicht.
+- Das eigene Rufzeichen selbst steht oben als Schaltfläche. Ein Klick führt
+  direkt zur Eingabe unter Quellen / Empfangstest. Dort speichern.
+- Internationale Rufzeichen, Betriebsarten, Frequenzen, ADIF-Felder und
+  Originalkommentare der Cluster werden nicht übersetzt. Windows-eigene
+  Fehlermeldungen und Dialogschaltflächen können der Windows-Sprache folgen.
+- Die Anleitung im Programm wird ebenfalls in der gewählten Sprache angezeigt.
+- Der bisherige Desktop-Link bleibt bewusst erhalten und startet Deluxe.
+
+ERSTER START
+1. Falls eine ältere Version läuft: schließen.
+2. ZIP vollständig in einen festen Ordner entpacken, z. B. Dokumente (Rechts-
+   klick -> Alle extrahieren). Den Ordner danach nicht verschieben oder löschen.
+3. Im entpackten Ordner WWA-Copilot auf Start.cmd doppelklicken.
+   Windows erstellt die WWA-Copilot.exe aus den mitgelieferten C#-Dateien.
+   Kein Python, kein Arduino, kein ESP32 und keine Adminrechte nötig.
+   Falls der .NET-Framework-Compiler fehlt oder ein Fehler erscheint,
+   bitte einen Screenshot schicken.
+4. Beim Programmstart wird das Desktop-Symbol "WWA CO-Pilot von OE5GTE"
+   automatisch angelegt. Künftig öffnet ein Doppelklick auf das Symbol direkt
+   das Programm. Start.cmd ist nur nach Aktualisierung erneut nötig.
+   Falls das Symbol fehlt: Reiter Anleitung -> Desktop-Symbol erstellen.
+   Alternativ: Rechtsklick auf WWA-Copilot.exe -> Weitere Optionen anzeigen
+   -> Senden an -> Desktop (Verknüpfung erstellen).
+5. Der Live-Empfang startet automatisch. HamQTH benötigt kein Rufzeichen.
+   Unter Quellen / Empfangstest kannst du zusätzlich einmalig dein eigenes
+   Amateurfunkrufzeichen hinterlegen. Speichern & Telnet starten anklicken.
+   Danach verbinden sich die gewählten Telnet-Cluster bei jedem Programmstart.
+   Die Rufzeichen anderer Nutzer werden nicht voreingestellt.
+6. Die Registerkarte Live-Spots zeigt nur passende WWA-Teilnehmer.
+   Quellen / Empfangstest zeigt den tatsächlichen Datenempfang auch dann,
+   wenn gerade keine einzige WWA-Station auf Sendung ist.
+
+AUTOMATISCHE DATENQUELLEN
+- HamQTH: dokumentierte öffentliche HTTPS-API, ohne Login. Abruf der letzten
+  bis zu 200 HF-Spots alle 45 Sekunden. Danach lokaler WWA-Filter.
+  https://www.hamqth.com/developers
+- DXFun / EA4RCH: dxfun.com:8000 (Telnet, eigenes Rufzeichen).
+  https://www.dxfuncluster.com/telnet/
+- ÖVSV / OE3XHQ: dxcluster.oevsv.at:7300 (Telnet, eigenes Rufzeichen).
+- G1FEF: dxc.hamserve.uk:7300 (Telnet, eigenes Rufzeichen).
+  https://wiki.dxspider.net/wiki/How_to_connect
+- Die Quellen sind im Reiter Quellen / Empfangstest einzeln an- und abwählbar.
+  Bei Verbindungsfehlern erfolgen automatische Neuversuche mit Wartezeit.
+  Wenn ein Telnet-Knoten ein Passwort verlangt, wird kein Login erzwungen.
+- DX-Cluster sind miteinander vernetzt. Dieselben Spots werden aus mehreren
+  Quellen zusammengefasst, sofern Rufzeichen, Band, Frequenz und Zeit passen.
+  Letzte Meldung je Rufzeichen/Band/Betriebsart; keine Garantie für Vollständigkeit.
+- Keine direkte HamAward-OnAir-API, keine Umgehung von deren Zugangsregeln.
+  Kein Senden von Spots, kein CAT und kein automatischer Funkbetrieb.
+- Telnet ist unverschlüsselt; zum Login wird das gespeicherte eigene Rufzeichen
+  an den jeweiligen Server übermittelt. HamQTH arbeitet per HTTPS ohne Login.
+
+EMPFANGSTEST (auch VOR dem WWA-Start)
+- Öffne Quellen / Empfangstest. Dort werden Status und UTC-Zeit des letzten
+  erfolgreichen Abrufs angezeigt und die neuesten allgemeinen echten DX-Spots
+  aufgelistet, auch von Nicht-WWA-Stationen.
+- Damit siehst du schon vor dem Beginn des Awards, ob Daten empfangen werden.
+- Demo (nur Test) zeigt separat ausdrücklich fiktive WWA-Beispiele.
+  Über den Demo-Knopf (oder den oberen Empfang-Knopf) wieder beenden.
+  In der Demo kannst du testweise abhaken. Diese Markierungen werden beim
+  Verlassen der Demo gelöscht und niemals als echte QSOs gespeichert.
+- Die WWA-Liste darf zwischen Veranstaltungen leer sein, obwohl der Empfang läuft.
+
+PUNKTE UND RANGLISTEN
+- Die Wertungsleiste bleibt auf allen Registerkarten sichtbar. Sie zeigt die
+  offiziellen Punkte, den Weltrang, den Nationalrang (mit nationalen Punkten)
+  und gültige QSOs der ausgewählten Kategorie. Aktualisierung alle zwei Minuten
+  zusammen mit dem QSO-Abgleich, auch wenn dieser deaktiviert ist.
+- Eigenes Rufzeichen unter Quellen / Empfangstest eingeben und speichern.
+- Bei Wertung kannst du Automatisch, Mixed, SSB, CW oder DIGI einstellen.
+  Automatisch verwendet die tatsächlich von HamAward angezeigte Kategorie
+  (zurzeit z.B. SSB, falls noch keine Mixed-Wertung möglich ist). Die Kategorie
+  ist in der Punkteleiste ausdrücklich angegeben. Mixed ist bei WWA laut
+  HamAward erst mit mindestens je einem bestätigten QSO in SSB, CW und DIGI
+  verfügbar. Fehlende Rangdaten werden mit — dargestellt, niemals erfunden.
+- Bei Land kannst du dein Land wählen oder Automatisch (HamAward) belassen.
+  Die nationale Wertung ist immer an die von HamAward dem Rufzeichen zugeordnete
+  Landes-/DXCC-Wertung gebunden. Hat HamAward ein anderes Land zugeordnet,
+  erscheint ein Hinweis statt eines falschen Nationalrangs. Das erkannte Land
+  wird bei Bedarf zur Auswahl ergänzt. Land und Kategorie werden gespeichert.
+- Mit Wertung öffnen gelangst du auf die offizielle Seite. Bei Abruffehlern
+  bleibt die letzte verfügbare Weltwertung sichtbar, mit Zeit des letzten Abrufs
+  und Fehlerhinweis; ein fehlender Nationalrang wird nicht als Null angezeigt.
+- Das Programm rechnet keine eigenen Award-Punkte und behauptet keine
+  Platzierungen aus einer anderen Wertung. Der 00:00-UTC-Reset betrifft nur
+  die täglichen QSO-Markierungen, nicht den Gesamtpunktestand des Awards.
+
+AUTOMATISCHER WWA-KALENDER
+- Beim Start und alle 30 Minuten wird https://hamaward.cloud/awards abgefragt.
+  Das Programm erkennt die veröffentlichten WWA-Veranstaltungen anhand des
+  Namens, der Award-ID und der Termine: Januar-WWA, World Wide Award Sprint,
+  Young Ladies WWA (YL WWA), Youth WWA und weitere gleichnamige WWA-Varianten.
+- Während einer aktiven Veranstaltung wird deren offizielle Seite automatisch
+  verwendet. Im Kopf steht der aktive Award und sein UTC-Zeitraum. Wenn kein
+  Award aktiv ist, erscheint der nächste bereits im öffentlichen Katalog
+  gelistete WWA oder der Hinweis, dass der Kalender geprüft wird.
+- Wenn zwei passende Awards gleichzeitig aktiv sind, wird der mit dem jüngeren
+  Starttermin verwendet. Kalenderdaten werden lokal für kurzfristige Ausfälle
+  gespeichert. Noch nicht mit Award-ID veröffentlichten Veranstaltungen kann
+  das Programm erst automatisch folgen, wenn sie im Katalog erscheinen.
+- QSO-Automatik: Datenspeicher pro Award-ID und eigenem Rufzeichen getrennt;
+  manuelle QSO-Merkliste getrennt nach Award. Die alte Januar-2027-Merkliste
+  und die beim Update vorhandenen Einstellungen werden übernommen.
+- Die Aktivatorliste wird aus der offiziellen QSO-Suche des aktiven Awards
+  laufend abgeglichen. Der Januar-2027-Startbestand ist bereits enthalten.
+  Neue Aktivatoren ohne hinterlegtes Land werden neutral als WWA-Aktivator
+  bezeichnet. Dafür muss ein eigenes Rufzeichen hinterlegt sein.
+- Es wird nur der öffentliche Datenbestand aktualisiert, keine Software
+  heimlich heruntergeladen oder installiert. Das funktioniert auch bei neuen
+  Award-IDs, solange HamAward dieselbe öffentliche Seitenstruktur verwendet.
+  Falls HamAward Schnittstellen oder HTML grundlegend ändert, ist eventuell
+  eine Programmaktualisierung erforderlich.
+
+AKTIVATOREN
+- Die Stationen.csv enthält als Startbestand 110 WWA-Teilnehmer, Stand 01.01.2027.
+  Die Rufzeichen wurden mit der öffentlichen QSO-Suche des WWA 2027 abgeglichen.
+- Der Reiter Aktivatoren zeigt alle hinterlegten Rufzeichen und Länder mit dem
+  letzten Spot, sofern vorhanden. "Kein aktueller Spot" ist KEINE Off-Air-Aussage.
+- Die Live-Spots werden mit dieser Liste abgeglichen. So werden auch D4Z, N1W
+  und andere Rufzeichen ohne WWA-Suffix erkannt.
+- Neue Rufzeichen werden automatisch aus der öffentlichen QSO-Suche des
+  aktuellen Awards übernommen. Optional auch bisher ungeprüfte WWA-Rufzeichen anzeigen.
+- Offizielle, fortlaufend ergänzte Liste: https://hamaward.cloud/wwa/teams
+- Offizielle WWA-Infos und Wertung: https://hamaward.cloud/wwa
+- Ergänzende Ankündigung: https://www.425dxn.org/wbullpdf.php?op=wbullpdf&query=1860
+
+LIVE-SPOTS / FILTER
+- Rufzeichen, Land, Frequenz in kHz, Band, Mode, Alter, Status, Spotter,
+  Cluster-Quelle(n) und Kommentar.
+- Ein Häkchen pro Betriebsart: SSB, CW, FT8, FT4, RTTY, PSK, Digital sonstige,
+  Unbekannt. Mehrfachauswahl ist möglich und wird gespeichert.
+- Eine Betriebsart wird aus Spot-Kommentar oder der Quellangabe bestimmt.
+  FT8/FT4 können bei üblichen Arbeitsfrequenzen geschätzt werden (*).
+  "Unbekannt" heißt: nicht zuverlässig bestimmbar. Bitte selbst bestätigen.
+- Meldungen bis 10 Minuten alt gelten als frisch, bis 60 Minuten bleiben sie
+  sichtbar. Das beweist NICHT, dass die betreffende Station noch QRV ist.
+- Bei passender, ungearbeiteter neuer Station kann ein Signalton erklingen.
+- Über Empfang pausieren / fortsetzen den Datenempfang steuern.
+
+AUTOMATISCHER HAMAWARD-QSO-ABGLEICH (AKTUELLER WWA)
+- Unter Quellen / Empfangstest muss dein eigenes Rufzeichen (z.B. OE5GTE)
+  gespeichert sein. Vorhandene Einstellungen und lokale Markierungen bleiben.
+- Im Reiter Meine QSOs ist HamAward automatisch prüfen standardmäßig aktiv.
+  Der Co-Pilot ruft die öffentliche QSO-Suche des aktiven WWA alle zwei Minuten ab.
+  Über HamAward QSO-Suche kannst du die offizielle Seite selbst vergleichen.
+  Kein HamAward-Passwort, keine Anmeldung und keine Premium-API erforderlich.
+- Nur tatsächlich in der Matrix bestätigte Kombinationen aus Aktivator, Band
+  und Modus werden erkannt. SSB, CW, FT8, FT4, RTTY, PSK sind getrennt.
+  Ein allgemeines DIGI ohne exakte Betriebsart wird nicht als FT8/FT4 gewertet.
+- Am ersten Veranstaltungstag stammen alle bestätigten QSOs dieses Awards vom ersten
+  UTC-Tag. Sie werden bei jedem erfolgreichen Abgleich automatisch markiert.
+- WICHTIG ab dem zweiten Veranstaltungstag: Die öffentliche QSO-Suche stellt nur kumulierte Zahlen
+  bereit, nicht das Einzel-QSO-Datum. Das Programm erkennt Erhöhungen zwischen
+  zwei Abfragen desselben UTC-Tages. Standardmäßig werden sie dem Abruf-Tag
+  zugeordnet und ausgeblendet; bei verspätet hochgeladenen QSOs kann dieser Tag
+  vom tatsächlichen QSO-Datum abweichen. Die Quelle in Meine QSOs nennt dies
+  ausdrücklich. Bei der ersten Abfrage nach Mitternacht oder nach Installation
+  mitten im Award wird nur die Ausgangsbasis aktualisiert; nicht eindeutig
+  zuordenbare Änderungen werden nicht automatisch als heutiges QSO markiert.
+- Wer nur exakt datierte Markierungen möchte, deaktiviert den Haken Neue
+  Bestätigungen nach Abruf-UTC-Tag ausblenden. Dann bleiben ab dem zweiten Veranstaltungstag die
+  manuelle Markierung und der ADIF-Import mit QSO_DATE für die Tagesfilterung.
+  Der öffentliche Abgleich muss nicht deaktiviert werden.
+- 00:00 UTC: Tagesmarkierungen des Vortages werden nie auf den neuen Tag
+  übertragen. Eine Station kann wieder erscheinen, sobald ein Spot verfügbar
+  ist. In Österreich entspricht dies im Winter 01:00 Uhr MEZ, im Sommer 02:00 Uhr MESZ.
+- Unter Meine QSOs stehen Quelle und Datumsbezug. In Live-Spots muss der Haken
+  Gearbeitete heute ausblenden gesetzt sein. Nur die konkrete Kombination wird
+  ausgeblendet, niemals automatisch alle Bänder oder Betriebsarten einer Station.
+- Gibt es keinen Internetzugang oder ändert HamAward das Datenformat, bleiben
+  die bisherigen Markierungen erhalten. Status und Fehler stehen in Meine QSOs.
+  Nach Fehlern wird frühestens nach fünf Minuten erneut versucht. Pause und Demo
+  unterbrechen den Abruf, ohne die echten Markierungen zu verändern.
+- HamAward-Basis und Tagesmarkierungen werden pro eigenem Rufzeichen getrennt
+  gespeichert. Beim Neustart bleibt der Tagesstand erhalten. Nur das eigene
+  öffentliche Amateurfunkrufzeichen wird an HamAward gesendet.
+- Dies ist keine offizielle HamAward-Anwendung. Exakte Einzel-QSO-Daten aus
+  einem offiziellen Logexport sind für eine garantiert datumsrichtige Erkennung
+  ab dem zweiten Tag erforderlich. Dieser Export ist nicht automatisch angebunden.
+
+QSO ABHAKEN (weiterhin möglich)
+- Nach einem echten QSO in der Live-Liste auf das Häkchen in der QSO-Spalte
+  oder auf QSO als gearbeitet markieren klicken und bestätigen.
+- Die konkrete Kombination aus UTC-Datum, Rufzeichen, Band und Betriebsart
+  wird lokal gespeichert. Beispiel: DA0WWA, 40m, SSB heute; CW auf 40m
+  und SSB auf 20m bleiben weiter offen.
+- Gearbeitete heute ausblenden ist standardmäßig aktiv. Ohne Haken sind
+  gearbeitete Spots wieder sichtbar.
+- Um 00:00 UTC startet ein neuer Tag. Die Station kann erneut auftauchen, wenn
+  sie gemeldet wird. Bei unklarer Betriebsart muss sie bestätigt werden.
+- Im Tab Meine QSOs können Markierungen entfernt und ADIF-Dateien importiert
+  werden. Der Import akzeptiert bekannte Teilnehmer im aktuellen WWA und
+  unterstützte Bänder/Modes; Duplikate werden zusammengeführt.
+- Manuelle/ADIF-Markierungen sind keine offizielle Award-Bestätigung.
+- Einstellungen und QSO-Markierungen liegen in %LOCALAPPDATA%\WWA-Copilot.
+  Frühere QSO-Markierungen bleiben erhalten.
+
+PROGRAMMHILFE
+- Diese Anleitung steht sowohl im Programmordner als Anleitung.txt als auch
+  im Reiter Anleitung zur Verfügung.
+
+INFO & SPENDE
+- Autor: Alexander Gaisbauer (OE5GTE).
+- Im Reiter Info & Spende gibt es einen Dank an die Nutzer und Bankdaten für
+  eine freiwillige Spende. Nutzung kostenlos; keine Zahlung wird ausgeführt.
+- Empfänger: Alexander Gaisbauer
+- IBAN: AT11 1506 2009 3105 1387
+- Optionaler Verwendungszweck: WWA CO-Pilot
+
+TESTSTATUS
+Version 0.7. Die öffentliche HamAward-QSO-Suche und die weltweite sowie österreichische
+SSB-/CW-Wertung wurden für den aktiven WWA 2027 erfolgreich abgerufen.
+Die Kalenderstruktur wurde anhand des aktuellen Katalogs und des Archivs
+2026 (Januar, Sprint, YL und Youth) geprüft. Zukünftige Awards sind noch
+nicht live testbar. Die Ranglisten-Erkennung folgt der aktuellen Webseiten-
+struktur. Der optionale QSO-Test.cmd testet die Logik auf Windows offline.
+In der vorliegenden Entwicklungsumgebung sind weder Windows noch ein
+C#-Compiler verfügbar; Programmfenster, DLL-Referenzen und Live-Verbindungen
+müssen auf dem Windows-11-PC praktisch geprüft werden.

@@ -1,0 +1,50 @@
+MINI HAMCLOCK & WWA CO-PILOT - OE5GTE
+Oeffentliche Komplettfassung: Display v0.7 + Datenserver v0.6
+============================================================
+Entwicklungsstand: Quellcode, kein vorgefertigtes Flash-Image.
+Die neue Rufzeichen-Konfiguration wurde als Quellcode geprueft,
+aber nicht auf echten ESP32-Boards kompiliert oder geflasht.
+Bisherige persoenliche Projektversionen werden nicht veraendert.
+
+MATERIAL:
+- 1 LCDWIKI ES3C28P (ESP32-S3, 2,8 Zoll Touch, 320x240)
+- Optional: 1 ESP32-S3-N16R8 (16 MB Flash / 8 MB PSRAM)
+- fuer zwei Boards: 3 passende UART-Verbindungsleitungen, zwei USB-Datenkabel
+- passende isolierte USB-Stromversorgung(en), Lautsprecher fuer Displayboard optional
+- Windows-PC, Arduino IDE 2 mit Espressif ESP32-Boardpaket,
+  Adafruit GFX und Adafruit ILI9341 (mit Abhaengigkeiten) installiert.
+- WLAN / Internet, eigenes Amateurfunkrufzeichen fuer Telnet-Cluster.
+Keine SD-Karte, kein CAT-Anschluss am Funkgeraet erforderlich.
+
+EINRICHTUNG:
+1. ZIP vollstaendig entpacken; 0-Rufzeichen-eintragen.cmd starten.
+   Eigenes Rufzeichen angeben, nicht das des Entwicklers.
+   Alternativ in beiden Dateien EigenesRufzeichen.h die leeren Anfuehrungszeichen
+   fuer CLUSTER_CALLSIGN mit dem eigenen Rufzeichen fuellen. Leer = Telnet AUS.
+   Wenn Windows das PowerShell-Skript sperrt, Header manuell bearbeiten;
+   keine Sicherheitsrichtlinien deaktivieren.
+2. Arduino IDE / seriellen Monitor schliessen. Beide Boards stromlos trennen.
+   Wer nur das Displayboard nutzt, ueberspringt die Datenserver-Schritte.
+3. Nur den optionalen Datenserver per USB anschliessen. 1-Datenserver-starten.cmd
+   starten, COM-Port vollstaendig (z.B. COM12) eingeben, Upload bestaetigen.
+4. Datenserver abziehen. Nur das Displayboard per USB verbinden.
+   2-HamClock-starten.cmd starten und dessen COM-Port auswaehlen.
+5. Beide Boards stromlos machen. UART-Belegung am konkreten Board verifizieren.
+   Am Displayboard UART P2: GND -> GND, TX -> GPIO17 (RX),
+   RX -> GPIO18 (TX). 5-V-Pin NICHT zwischen Boards verbinden.
+   Keine Anschluesse allein nach Kabelfarben identifizieren.
+   Beide Boards ueber geeignete USB-Eingaenge versorgen; nicht gleichzeitig
+   verschiedene 5-V-Quellen aneinander anschliessen.
+6. Display einschalten und WLAN ueber die Touchoberflaeche konfigurieren.
+   QTH Locator im Menu einstellen, sonst wird nur ein ungefaehrer OE5-Standort benutzt.
+   Telnet verwendet das selbst konfigurierte Rufzeichen und ist unverschluesselt.
+   WLAN-Daten bleiben lokal; bei zwei Boards werden sie ueber eine kurze,
+   physische UART-Verbindung weitergegeben. Nicht an ungekannte Geraete anschliessen.
+7. Allgemeine DX-Liste und die Empfangsstatus pruefen. Die WWA-Liste darf
+   ohne laufenden Award oder ohne aktuelle Spots leer sein. Kein CAT/Betrieb am TRX.
+   Eine fehlende oder alte ISS-Position ist kein Signal fuer eine tatsaechliche Passage.
+
+Bitte die bisherigen ausfuehrlichen Bedienungsanleitungen ebenfalls lesen.
+Die aktuellen Skripte ersetzen die alten Upload-Schritte in jenen Dateien.
+Datenquellen koennen sich aendern; keine Garantie fuer QRV oder Verbindungen.
+SGP4-Lizenzdatei ist enthalten, verwendete Quellen sind in den Anleitungen genannt.

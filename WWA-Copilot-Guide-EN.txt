@@ -1,0 +1,24 @@
+WWA CO-PILOT DELUXE by OE5GTE · Windows 11 · 0.7
+================================================
+
+FIRST START / LANGUAGE
+Close the previous version, extract the complete ZIP into a permanent folder and double-click Start.cmd. No Python, Arduino or administrator rights are needed. Windows builds WWA-Copilot.exe locally. The existing desktop shortcut is updated and can be used for future starts.
+Choose your language in the Language box at the top right. The program reopens automatically in that language, retaining your callsign, country, filters and stored QSOs. Click the callsign button at the top to open Sources / test. Enter your own amateur radio callsign and click Save & start Telnet. It is not preset to the developer's callsign.
+
+LIVE SPOTS
+HamQTH (HTTPS), DXFun, ÖVSV and G1FEF retrieve DX reports automatically. Select sources in Sources / test; the latest general reports and connection status appear there. Telnet requires your callsign and is unencrypted. Live spots displays WWA activators, frequency in kHz, band, mode, age, source and original cluster comment. Select multiple modes or one band. Enable the sound alert if desired. Reports up to 10 minutes old are fresh, up to 60 minutes remain visible; a report is not proof of QRV. * marks a guessed mode, which must be checked before transmitting. Demo is fictional and never changes real QSO records.
+
+CONFIRMED QSOs
+My QSOs: Check HamAward automatically is enabled by default. Every two minutes the public HamAward QSO matrix is checked using your callsign. A confirmed combination is activator + band + mode, not the entire station. Keep Hide worked today selected in Live spots. At 00:00 UTC, yesterday's marks expire from the filter; other bands and modes remain available. History is kept locally.
+IMPORTANT: HamAward's public matrix contains cumulative counts, not individual QSO dates. On the first award day, all confirmations belong to that UTC day. After the first day, new counts between same-day requests can be assigned only to the UTC retrieval day; late uploads may belong to another day. Changes across midnight are not assigned automatically. Disable the retrieval-day filter in My QSOs if exact dates are required. Manual marking and ADIF import remain available. They are local records, not official confirmations. Unknown digital modes are not treated as FT8 or FT4. QSO marks persist across restarts. Automatic confirmation is separated by callsign and award.
+
+POINTS / RANKS
+The top bar displays official points, worldwide rank, national rank and valid QSOs. Updated every two minutes. Choose Auto, Mixed, SSB, CW or DIGI. Mixed requires at least one valid contact in each of SSB, CW and DIGI. Auto uses the actual category returned by HamAward. Select your country or leave Auto (HamAward); the ranking must match the country/entity that HamAward assigns to your callsign. Missing ranks display a dash. If your country does not match, correct the choice; a false rank is never shown. Open ranking takes you to the official website. Award points do not reset at midnight.
+
+AUTOMATIC EVENT CALENDAR
+The official list at https://hamaward.cloud/awards is checked at startup and every 30 minutes. Published WWA January, Sprint, Young Ladies WWA and Youth WWA events are detected by official ID, name and dates. The active event appears in the header and its activators are refreshed from the QSO matrix. If two awards overlap, the one with the later start is selected. Future awards can only be recognized once listed publicly. Data updates are automatic; programs are not silently installed. If HamAward changes its public HTML, a new software version may be necessary. If a data source is unavailable, the program displays the error and retains saved marks.
+
+INFO & DONATION
+Free to use. Thank you to all amateur radio friends! Voluntary support: Alexander Gaisbauer (OE5GTE), IBAN AT11 1506 2009 3105 1387. The program never initiates a payment. Vy 73!
+
+International radio codes, callsigns, frequencies and original DX comments are not translated. Windows system dialogs/errors can follow the Windows language. The German detailed manual remains included as Anleitung.txt.

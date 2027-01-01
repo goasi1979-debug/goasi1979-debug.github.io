@@ -1,0 +1,108 @@
+MINI HAMCLOCK & WWA CO-PILOT – OE5GTE
+Tischgehaeuse, Entwurf V1
+====================================
+
+AUFBAU UND MASSE
+----------------
+Gehaeuse ohne Fuesse: 112 (Breite) x 96 (Hoehe) x 46 mm (Tiefe mit Deckel).
+Zwei abnehmbare Fuesse, 25 Grad Neigung nach hinten.
+Standfuss-Flaeche ca. 87 mm tief; gesamte Hoehe auf den Fuessen ca. 111 mm.
+Frontwand 3 mm, Seitenwand 2,8 mm, Rueckwand 3 mm.
+Gehäuse wird als einteiliger, hinten offener Frontkoerper gedruckt.
+Die Rueckwand traegt die zweite Platine; das Display und der Lautsprecher
+werden von hinten in den Frontkoerper eingesetzt. Alle Leitungen bleiben
+im Inneren. Das Gehaeuse darf nicht mit Metallfilament gedruckt werden, um
+die WLAN-Antennen nicht abzuschirmen.
+
+Grundlage:
+- LCDWIKI ES3C28P: 86 x 50 mm PCB, Lochraster 78 x 42 mm, vier
+  Loecher Durchmesser 3,2 mm, Gesamtdicke 10,6 mm laut Herstellerzeichnung,
+  Rev. V1.0, Fig. 5.1. Die zuvor genannte Hoehe 60 mm war unzutreffend.
+  https://www.lcdwiki.com/res/ES3C28P/ES3C28P_Size.pdf
+- Zweites Board: 63,5 x 28,3 mm (vom Nutzer gemessen).
+- Lautsprecher: 40 x 28,5 mm (vom Nutzer gemessen).
+- Noch nicht gemessen: Bauhoehe und nach unten hervorstehende Stiftleisten
+  des zweiten Boards, Lautsprecherhoehe, Stecker-/Kabelbiegung.
+  Die Platinenhalterung ist fuer max. ca. 11 mm Pin-Ueberstand unter der
+  Platine und bis ca. 22 mm Gesamthoehe inkl. Pins ausgelegt.
+  Der Lautsprecher kann bis ca. 16 mm dick sein, Befestigung per
+  losem Kunststoffband. Die genauen Bauteile wurden nicht physisch vermessen
+  oder zur Probe eingepasst. Bitte VOR dem grossen Druck pruefen.
+
+DRUCKDATEIEN (STL, MILLIMETER, MASSSTAB 100 %)
+--------------------------------------------
+01-Frontkoerper.stl           1x, Frontflaeche unten, offene Seite oben
+02-Rueckwand.stl              1x, Aussenflaeche unten, Halter oben
+03-Standfuss-2x-drucken.stl    2x, auf der flachen Seitenflaeche belassen
+04-Passschablone-optional.stl 1x, zuerst als Massprobe empfohlen
+
+Die exportierten STL sind bereits in der passenden Druckorientierung.
+Nicht automatisch auf eine andere Flaeche drehen, beim Import nicht skalieren.
+Empfehlung: PETG (oder PLA fuer kuehlen Innenbereich), 0,4-mm-Duese,
+Schichthoehe 0,20 mm, 3-4 Aussenwaende, 15-25 % Fuellung, 4 Boden-/Deckschichten.
+Die Geometrie ist fuer weitgehend stuetzfreien Druck ausgelegt. Im Slicer
+auf die kleinen Ueberhaenge der Halterungen, Kabelbinder-Oeffnungen und
+Fasen achten; bei Bedarf lediglich lokale Stuetzstruktur einschalten.
+Fuer die gravierte Front eine glatte Druckplatte verwenden.
+Druckbett mindestens 120 x 104 mm inklusive Rand empfohlen; tatsaechliche
+Bettgroesse und Haftung vor Druckbeginn im Slicer kontrollieren.
+
+MONTAGE
+-------
+1. Passschablone drucken und Lochposition sowie Bildschirm- und
+   Lautsprecher-Ausschnitt pruefen. Schablone nur als Massprobe, nicht
+   als spaetere Montageplatte. Falls Maße abweichen: SCAD-Datei anpassen.
+2. Boards stromlos machen. Display von hinten mit Glas nach vorne
+   einsetzen. Vier M3 x 5 bis 6 mm Schrauben in die gedruckten
+   Pilotloecher, vorzugsweise Kunststoff/geeignete selbstschneidende
+   Schrauben und duenne isolierende Unterlegscheiben. Von Hand ansetzen,
+   nicht durch den Boden schrauben, nicht auf das Glas druecken.
+   Die Frontfensterfase laesst das aktive Display frei; die leichte
+   Vertiefung schuetzt Touchscreen und Glaskanten.
+3. Lautsprecher mit Schallseite zum Frontgitter setzen. Eine duenne
+   nichtleitende Schaumdichtung am Rand (nicht auf der Membran und
+   nicht ueber dem Gitter) verhindert Klappern. Lose mit Kunststoffband
+   durch die zwei seitlichen Buegel ueber der Rueckseite halten.
+   Nicht an Kabeln, Membran oder Steckern ziehen; nicht quetschen.
+4. Zweites Board in die Rueckwand-Schienen setzen, USB-Anschluesse
+   zur grossen rechteckigen Kabeloeffnung. Stiftleisten muessen frei
+   bleiben; falls noetig duennes isolierendes Polster, keine leitende
+   Befestigung. Mit weichem Kunststoffband durch die Schienenschlitze
+   befestigen, nicht auf aktive Bauteile oder Antenne druecken.
+   Bei zu langen Pins oder mechanischer Kollision nicht erzwingen.
+5. UART-Leitungen mit ausreichend Spiel verlegen. Die beidseitigen
+   Gehaeuse-Ausschnitte erlauben Zugang zum Display-USB und ggf. Reset/Boot.
+   Die grosse Rueckwandoeffnung erlaubt Kabeldurchfuehrung und den Zugang
+   zu den USB-Anschluessen des zweiten Boards. Der genaue Steckerzugang
+   muss beim konkreten Kabel geprueft werden.
+6. Rueckwand mit 4 x M3 x 8 mm in die vorgesehenen Pilotloecher
+   verschrauben. Zuerst locker ausrichten; nicht ueberdrehen.
+7. Zwei Fuesse nebeneinander (ca. 74 mm Mittelpunktabstand) aufstellen,
+   Gehaeuse in die 25-Grad-Auflage setzen. Optional rutschfeste Gummipads
+   unterkleben. Fuesse nicht als mechanische Verriegelung ansehen.
+8. Kleine optionale Frontoeffnung Ø3,4 mm fuer einen spaeteren Lichtleiter.
+   Sie ist NICHT auf die LED des zweiten Boards ausgerichtet. Den
+   Lichtleiter bei Bedarf separat einbauen oder die Oeffnung verschliessen.
+
+STROM / WAERME / BETRIEB
+-----------------------
+Das Gehaeuse ist nur fuer isolierte Kleinspannungsversorgungen vorgesehen.
+Die gemeinsame 5-V-Versorgung der beiden Boards muss noch fachgerecht
+geloest werden. Bis dahin beide Boards ueber ihre USB-Eingaenge versorgen;
+die nicht bestaetigte direkte 5-V-UART-Stromleitung nicht wieder anschliessen.
+Eine geeignete externe 5-V-Stromversorgung mit passender Verteilung
+und Zugentlastung kann spaeter verwendet werden. Keine Netzspannung,
+keine Akkus oder unbekannten Netzteile im Gehaeuse verbauen.
+Lueftungsoeffnungen freihalten, Temperatur und Stabilitaet nach Einbau
+unter Last kontrollieren. Kein Kabel gegen die Rueckwand quetschen.
+Wenn an der Amateurfunkstation Stoerungen auftreten, Stromversorgung
+und Kabel auf HF-Einstrahlung bzw. Stoerabstrahlung pruefen.
+
+EDITIEREN
+---------
+HamClock-OE5GTE.scad in OpenSCAD oeffnen. Oben sind Gehaeuse-, Board-,
+Lautsprecher- und Befestigungsmasse als Parameter festgelegt.
+'part' auf body, cover, stand oder gauge setzen, F6 rendern und STL exportieren.
+'assembly' zeigt eine konzeptionelle Zusammenstellung von Rumpf und Rueckwand.
+Die beiden Vorschau-PNG zeigen das echte exportierte CAD-Modell in
+einer simulierten Tischaufstellung, nicht ein Foto eines gedruckten Teils.

@@ -1,0 +1,116 @@
+﻿OE5GTE MORSE TRAINER – Teststatus Version 1.8
+
+- Originaler SELBSTTEST.js vollständig bestanden (alle Trainings-, Morse-, Timing-, Eingabe-, simulierte Audio- und COM-Tests).
+- SPRACH_TEST.js in allen sechs Sprachen bestanden: dynamische Beschriftungen, Moduswechsel, Alphabet, persistente Sprache. Ausführen: node SPRACH_TEST.js en (de/en/es/zh/hi/ar).
+- Windows-Compiler, echter Browser und Hardware stehen hier nicht zur Verfügung. Darstellung, Audioausgabe, echte COM-Geräte und Installer müssen praktisch in Windows geprüft werden. Der ursprüngliche PDF-Leitfaden 1.7 bleibt enthalten; zusätzliche Kurzanleitungen für die neuen Sprachen liegen bei.
+
+Historischer Testbericht v1.7:
+
+OE5GTE MORSE TRAINER – Teststatus Version 1.7
+=============================================
+ABNAHME IN DER ENTWICKLUNGSUMGEBUNG (Linux/Node.js)
+Alle automatisierten Tests bestanden; siehe SELBSTTEST.js.
+Ausführen mit installiertem Node.js: node SELBSTTEST.js.
+Node.js ist für die Nutzung des Trainers nicht erforderlich.
+
+1. Zeichen und Keyer
+- 54 eindeutige Morsezeichen: 26 Buchstaben, 10 Ziffern, 18 Sonderzeichen.
+- 3.888 getaktete Zeicheneingaben: alle 54 Zeichen, beide
+  Gebemodi (TX/Freies CW), sechs Keyer-Typen, Karte ein/aus, drei
+  Pausenprofile.
+- 594 zusätzliche getaktete Eingaben in sämtlichen 11 Übungsarten.
+- Insgesamt 4.482 getaktete Zeicheneingaben in der Regressionsmatrix;
+  diese wurden durch simulierte Tastkontakte statt direkter Decoder-
+  Zuweisung geprüft.
+- Lernpause und sehr entspannte Pause: langsamere aufeinanderfolgende
+  Punkte/Striche bleiben ein Zeichen; korrekte Zeichen- und Wortpausen.
+- Reproduzierter Timer-Verzug: gehaltene Paddle-Folge bleibt zusammen,
+  echte lange Pause bildet ein neues Zeichen; Zeichensofortbestätigung.
+- Iambic A/B-Squeeze, Einhebel, Ultimatic, mechanischer Bug, Handtaste,
+  Bildschirmtasten, DIT/DAH-Tausch und reiner Anschlusstest geprüft.
+- Tastenzuordnung anhand physischer Tastencodes einschließlich Numpad;
+  Hören mit normaler Texteingabe und Layout-Aliassen für Satzzeichen.
+
+2. Training und Lernstand
+- Alle 11 Übungsarten: Koch (54 Zeichen), Buchstaben, Zahlen, gemischt,
+  Sonderzeichen, alle Zeichen, Rufzeichen, eigenes Rufzeichen, Q-Gruppen,
+  Beispiel-QSO, eigener Text. Generator, RX-Audio-Plan und -Wiedergabe
+  sowie Auswertung geprüft.
+- Hörtraining 1: Start, Pause, Fortsetzen, Wiederholen, Stopp, Lösung,
+  Auswertung, Moduswechsel, QRN/QRM, Testton.
+- Hörtraining 2: 750 simuliert synchronisierte Tonelemente bei 5, 20/12
+  und 60 WPM, Zeichen-/Wortpausen, LED-Zustand, Zeichenposition,
+  Buchstabe und bereits gehörter Text, alle 11 Übungsarten.
+- Beide Methoden getrennt auswählbar und lokal gespeichert. Pause,
+  Fortsetzen, Wiederholen, Stopp, Ende und Ausgabeuhr simuliert geprüft.
+  Hören & Sehen erzeugt keine Prüfungsdaten; kein Lösungsleck in Methode 1.
+- Version 1.7: 60 Zeichenanzahl-Tests für beide Hörtrainings und die sechs
+  zufälligen Zeichenübungen (1, 5, 7, 40, 200 Zeichen).
+- 10.890 simulierte Tonelemente bei 2, 3 und 10 Wiederholungen, 5, 20/12
+  und 60 WPM, alle 54 Zeichen; Wiederholungsgrenzen, Abstände,
+  Zeichenposition, LED-Zähler und bereits gehörter Text geprüft.
+- 22 wiederholte Übungsabläufe (alle 11 Übungsarten in beiden Hörtrainings);
+  Eingabe/Auswertung der ursprünglichen Zeichen, Wiederholungsspeicherung,
+  Pause/Fortsetzen, Replay derselben Folge, neue Einstellungen ab Start,
+  Eingabegrenzen und unveränderte TX-Gruppen geprüft.
+- TX-Gebetraining: Start, Auswertung, Löschen; Freies CW unabhängig
+  vom ausgewählten Übungstyp; Zeichensatz unabhängig von offenen Fenstern.
+- UTF-8-TXT-Import, simulierter CSV-Export, Rufzeichen-Profile,
+  getrennte Statistik, lokale Speicherung und simulierte Neuinitialisierung.
+
+3. Hilfen und Darstellung
+- Spickzettel A-Z, Zahlen, Sonderzeichen vollständig; Live-Morsekarte
+  mit 26 LED-Knoten, Spiegelung, richtiger Folge, verzögerter Anzeige,
+  LED-Reihe und 28 Zahlen-/Sonderzeichenreferenzen. Hörtraining 1 verrät keine Lösung;
+  Hörtraining 2 folgt dem Klangpfad.
+- Dialoge, Karte/Spickzettel öffnen/schließen/verschieben, PDF-Bytes
+  identisch zur mitgelieferten Anleitung, freiwilliger Spendenhinweis.
+- 14 PDF-Seiten gerendert und visuell geprüft.
+- HTML-Struktur, eindeutige IDs, JavaScript-Syntax, lokale Ressourcen,
+  Content-Security-Policy, ZIP-Integrität, Installationsmanifest geprüft.
+
+4. Schnittstellen und Windows-Paket
+- Simulierte USB-HID-Tastatur, Gamepad-Tastkontakte, WebAudio,
+  Audio-Zweiton-Adapter (Pegel, Kontakt, Kalibrierung, Trennung),
+  COM-API (Ports, Verbindung, Zeitstempelkontakt, Trennung, Header)
+  erfolgreich. Dies sind keine Messungen an realen Geräten.
+- Installations-/Start-/Deinstallationsskripte, Zielpfade, Offline-
+  Rückfall, C#-Launcher und Windows-ICO statisch geprüft.
+
+NOCH NICHT UNTER REALEN BEDINGUNGEN ABGENOMMEN
+- Kompilierung der EXE, Windows-Installation, Startmenü-/Desktop-Icon,
+  Tray-Beenden und tatsächliche COM-/USB-/Audio-Hardware.
+- Vollständige Browserdarstellung, reale hörbare Tonausgabe, Latenzen
+  sowie Geräte-/Mikrofonfreigaben. Kein startbarer Windows- oder
+  Chromium-Browser in dieser Entwicklungsumgebung.
+- Die konkrete Konfiguration und Eingabegeschwindigkeit des Benutzers.
+  Eine Fehlerfreiheit auf allen Windows-Systemen kann nicht garantiert
+  werden.
+
+ABNAHMETEST AM EIGENEN PC
+1. Alte Version im Infobereich beenden. ZIP entpacken und installieren.
+   Desktop-Symbol, Startmenü, Programmstart und Info-Version prüfen.
+2. Freies CW, Zeichenerkennung Lernen, Live-Morsekarte öffnen.
+   Zahl 5: fünf einzelne Punkte mit ca. 300 ms Zwischenraum, danach
+   mindestens 650 ms Pause. Ausgabe muss genau 5 sein.
+   Zahl 0: fünf Striche; Fragezeichen: ..--.., dann Zeichenpause.
+   Jeweils mit geschlossener Karte wiederholen.
+3. Sehr entspannt (1200 ms) und Normales CW (2,5 DIT) ausprobieren.
+   Bei Handtaste die WPM dem Gebetempo anpassen.
+4. Tastenzuordnung lernen und tatsächliche Paddle-/HID- bzw. COM- und
+   Audioanschlüsse einzeln mit Nur Anschlusstest prüfen. Geeignete
+   Adapter verwenden; kein passives Paddle direkt an Audiobuchsen.
+5. Hörtraining 1: eigene Übung mit 0123456789 und Sonderzeichen; tippen,
+   auswerten. TX mit derselben Vorgabe geben und auswerten.
+   Hörtraining 2: eigener Text R5?, langsam abspielen; LED, Buchstabe,
+   Ton, Pause, Fortsetzen, Wiederholen und optionale Karte vergleichen.
+   Danach in Hörtraining 1 wechseln und erneut auswerten.
+   Zusätzlich in beiden Hörtrainings Buchstaben, 5 Zeichen und 3
+   Wiederholungen einstellen. 15 gesendete Morsezeichen (fünf Dreiergruppen)
+   erwarten, in Hörtraining 1 nur die fünf ursprünglichen Buchstaben
+   mitschreiben und auswerten. In Hörtraining 2 die Wiederholungsanzeige
+   beobachten. Wiederholen und danach eine neue Übung starten.
+6. Spickzettel, Karte, Anleitung, PDF, Rufzeichen und CSV prüfen.
+   Internetverbindung trennen und Training erneut ausprobieren.
+7. Beenden und erneut starten; Lernstand prüfen. Bei Bedarf über
+   Startmenü deinstallieren; Browser-Lerndaten bleiben erhalten.

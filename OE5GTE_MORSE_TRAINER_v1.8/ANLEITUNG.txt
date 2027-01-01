@@ -1,0 +1,367 @@
+﻿OE5GTE MORSE TRAINER – Version 1.8
+NEU: Sechs Sprachen (Deutsch, Englisch, Spanisch, Chinesisch, Hindi, Arabisch). Oben Sprache auswählen. Der Wechsel beendet die laufende Übung und lädt die Oberfläche neu. Einstellungen und gespeicherte Statistiken bleiben im bisherigen Browser-Profil. Die Trainingslogik bleibt unverändert. GUIDE-*.txt enthalten die mehrsprachigen Kurzanleitungen. Windows-Installer und ursprüngliches ausführliches PDF bleiben Deutsch.
+
+Die folgende ausführliche Anleitung der Version 1.7 gilt weiterhin:
+
+OE5GTE MORSE TRAINER
+Version 1.7 – Entwicklungsfassung
+==================================
+
+
+
+NEU IN VERSION 1.7
+------------------
+- In beiden Hörtrainings Anzahl Zeichen (1–200) einstellen: Koch, Buchstaben,
+  Zahlen, Gemischt, Sonderzeichen und Alle Zeichen. Fünfergruppen haben
+  bei Bedarf eine kürzere letzte Gruppe; Anzahl ohne Leerzeichen.
+- Wiederholungen je Zeichen (1–10), in allen 11 Übungsarten. Beispiel:
+  3 Zeichen und 2 Wiederholungen: A A, R R, T T. Längere Pausen zwischen
+  den ursprünglichen Zeichen trennen die Wiederholungsgruppen.
+- Hörtraining 1: jedes ursprüngliche Zeichen nur EINMAL mitschreiben,
+  also ART, unabhängig von der Anzahl der Wiederholungen.
+- Hörtraining 2: Zeichenposition, aktuelle Wiederholung, synchron
+  leuchtende LEDs. Bereits gehört zeigt Zeichen nach der letzten Wiederholung.
+- Rufzeichen und Q-Gruppen behalten ihre Gruppen-/Eintragsauswahl; bei
+  eigenem Text und Beispiel-QSO bestimmt der Text die Anzahl.
+- Einstellungen bleiben lokal gespeichert. Geänderte Anzahl und
+  Wiederholungen gelten beim nächsten Start. Wiederholen spielt die
+  bisherige Folge mit bisheriger Wiederholungsanzahl erneut ab.
+- Maximal 15 Minuten je Durchgang; bei längeren Folgen Anzahl, Text oder
+  Wiederholungen reduzieren bzw. Tempo erhöhen. Handbuch: Seite 14.
+- Gebetraining und Freies CW bleiben unverändert.
+
+NEU IN VERSION 1.6
+------------------
+- Hören (RX) hat zwei getrennte auswählbare Methoden:
+  Hörtraining 1 – Mitschreiben: wie bisher hören, eingeben und auswerten.
+  Hörtraining 2 – Hören & Sehen: großer Buchstabe, vollständiger Morsecode
+  und synchron leuchtende Punkt-/Strich-LEDs; kein Mitschreiben nötig.
+- Der aktuelle Ton leuchtet hell, bereits gehörte Elemente goldgelb,
+  kommende Elemente dunkel. "Bereits gehört" zeigt den letzten Teil des
+  vollständig gehörten Textes (maximal 100 sichtbare Textzeichen).
+- Alle 54 Zeichen und alle 11 Übungsarten, auch eigener Text / Rufzeichen.
+  Tempo, Farnsworth, Frequenz und Lautstärke wie zuvor einstellbar.
+- Pause, Fortsetzen, Wiederholen und Stopp steuern Ton und Bild gemeinsam.
+  Die Live-Morsekarte kann in Hörtraining 2 zusätzlich folgen; Hörtraining 1
+  zeigt weiterhin keine Lösung. Methodenwechsel beendet den Durchgang.
+- Hören & Sehen zählt nicht als bewertete Prüfung. Für die Genauigkeits-
+  statistik wird weiter Hörtraining 1 verwendet.
+- Hilfe direkt im Programm und aktualisiertes PDF (13 Seiten).
+
+NEU IN VERSION 1.5
+------------------
+- Integriertes Handbuch und PDF auf Version 1.5 aktualisiert (12 Seiten).
+- Zeichenerkennung / Gebepause gilt für jede TX-Übungsart und Freies CW,
+  unabhängig von der Live-Morsekarte. Standard für das Lernen: mindestens
+  650 ms warten, bevor der Decoder ein Zeichen bestätigt. Sehr entspannt:
+  mindestens 1200 ms. Normales CW: 2,5 DIT (20 WPM = ca. 150 ms).
+  Die Wortpause ist bei den Lernmodi entsprechend länger.
+- Erst alle Elemente einer Zahl/eines Sonderzeichens geben, danach länger
+  pausieren. Alternativ "Zeichen übernehmen" anklicken.
+- Verzögerungen des Browser-Timers und der Kartenzeichnung können eine
+  zusammengehörige automatische Morsefolge nicht mehr so leicht aufteilen.
+- Gemeinsamer Zeichensatz: A-Z, 0-9 und 18 Sonderzeichen (54 insgesamt).
+  Sonderzeichen und Alle Zeichen sind als Übungsarten direkt auswählbar.
+  Der volle Koch-Zeichensatz enthält jetzt ebenfalls alle 54 Zeichen.
+  Eigener Text und Hörantworten unterstützen denselben Zeichensatz.
+- Auf der Live-Morsekarte bleibt das bisherige A-Z-Schema erhalten.
+  Die vollständige LED-Reihe, die Fortsetzung und die neue Referenz für
+  Zahlen/Sonderzeichen zeigen sämtliche unterstützten Codes.
+- Unter Tastatur / USB-HID: DIT-Taste lernen oder DAH-Taste lernen wählen
+  und die gewünschte physische Taste drücken. Windows QWERTZ/QWERTY sowie
+  Nummernblock werden berücksichtigt; Textfelder verwenden das native
+  Betriebssystem-Tastaturlayout.
+- Hörtraining 1 (RX): Antwort mit normaler PC-Tastatur eingeben. TX und
+  Freies CW: mit der eingestellten Morsetaste morsen.
+
+NEU IN VERSION 1.4
+------------------
+- Oben "Live-Morsekarte" anklicken und Geben (TX), Freies CW oder
+  Hörtraining 2 wählen.
+  Der neue Entwurf ist an die verständliche Morse-Lernmünze angelehnt:
+  rechtwinklige Leitungen, runde Punkt-LEDs, längliche Strich-LEDs,
+  Buchstaben neben den eigentlichen Symbolen.
+- Standard wie auf der Münze: DIT links, DAH rechts, oben am START.
+  "DAH links" spiegelt die Karte. Links/Rechts verschiebt das Fenster.
+- Beispiel R: E (Punkt), A (Strich), R (Punkt). Die LEDs leuchten
+  goldgelb auf. Das aktuelle Element leuchtet beim Paddle ab Tonbeginn
+  besonders hell; der gesamte Weg bleibt anschließend sichtbar.
+- Bei Handtaste/Bug signalisiert die Lampe den Kontakt; der Punkt oder
+  Strich wird erst nach dem Loslassen eindeutig erkannt.
+- Der vollständige Morsecode erscheint auch als LED-Reihe oberhalb
+  der Karte. Zahlen und Sonderzeichen sind zusätzlich im Fortsetzungsfeld
+  sichtbar. Der letzte bestätigte Buchstabe bleibt separat ablesbar.
+- Die Anzeige arbeitet offline. Hörtraining 1 verrät keine Lösung.
+  Spickzettel und Live-Morsekarte sind weiterhin abwechselnd einblendbar.
+- Integriertes Handbuch und PDF auf Version 1.4 aktualisiert (Seite 11).
+
+NEU IN VERSION 1.2
+------------------
+- Teilbare Programmversion: "Mein Rufzeichen" eingeben und "Übernehmen"
+  auswählen. Eingabe und Rufzeichen-Vorschläge werden lokal gespeichert.
+  Rufzeichen mit Schrägstrich, z. B. OE5GTE/P, sind möglich.
+- Die Übung "Eigenes Rufzeichen" wiederholt das aktive Rufzeichen.
+  Zufällige Rufzeichengruppen enthalten es einmal; Beispiel-QSOs verwenden
+  es als eigene Station. Alle Übungs-QSOs sind fiktiv.
+- Pro Rufzeichen gibt es eine getrennte Lernstatistik und einen zugehörigen
+  CSV-Export. Beim Wechsel wird der laufende Durchgang zurückgesetzt.
+  Ohne Rufzeichen gilt weiterhin die allgemeine Statistik aus Version 1.1.
+  Die allgemeinen CW-Einstellungen bleiben gemeinsam.
+- Das Programm validiert das Eingabeformat, nicht die tatsächliche Zuteilung
+  des Rufzeichens. Kein Online-Verzeichnis, keine Anmeldung.
+- INSTALLIEREN.cmd richtet den Trainer mit einem eigenen CW-Icon auf dem
+  Desktop und im Startmenü ein. Das Script arbeitet ohne Internet und
+  ohne Administratorrechte. Der Windows-Launcher wird auf dem Ziel-PC
+  kompiliert. Bei fehlendem Compiler: Offline-HTML als Symbolziel.
+- Integriertes Handbuch und PDF auf Version 1.2 aktualisiert.
+
+INSTALLATION MIT DESKTOP-SYMBOL
+-------------------------------
+1. Eine ältere Trainer-Version zuerst über "Beenden" oder das Symbol im
+   Windows-Infobereich beenden. ZIP vollständig entpacken.
+2. INSTALLIEREN.cmd per Doppelklick starten und mit J bestätigen.
+   Das Installationsskript kopiert die Dateien in
+   %LOCALAPPDATA%\Programs\OE5GTE_MORSE_TRAINER.
+   Es versucht, die EXE mit dem lokalen .NET-Framework-Compiler zu erstellen.
+   Das Icon OE5GTE MORSE TRAINER wird auf dem Desktop und im Startmenü
+   eingerichtet. Die Installation ist benutzerbezogen, nicht systemweit.
+3. Per Doppelklick auf das Desktop-Symbol öffnet sich die Oberfläche im
+   Standardbrowser. Edge oder Chrome wird empfohlen. Ein erneuter Klick
+   auf das EXE-Symbol verwendet die laufende Version 1.7 statt einen
+   weiteren Server zu starten.
+4. Sollte der Compiler nicht verfügbar sein oder der Build fehlschlagen,
+   legt das Installationsskript den Link auf Trainer.html an. Hören,
+   Geben per Tastatur, Hilfe, Profile und Spickzettel sind weiterhin
+   offline möglich. COM-Port erfordert die erstellte Windows-EXE.
+5. Die Installation kann über die Startmenü-Verknüpfung
+   "OE5GTE MORSE TRAINER deinstallieren" oder DEINSTALLIEREN.cmd entfernt
+   werden. Bitte davor den Trainer beenden. Es werden nur die bekannten
+   Programmdateien und die zugehörigen Links entfernt. Lernstatistiken
+   und Rufzeichen bleiben im Browserprofil erhalten. Das Skript richtet
+   keinen Eintrag in den Windows-Einstellungen "Installierte Apps" ein.
+
+Portable Nutzung ohne Desktop-Installation: STARTEN.cmd oder Trainer.html
+im entpackten Ordner öffnen. Die HTML-Version nutzt den jeweiligen
+Browser-/Datei-Kontext; beim Wechsel zur EXE kann der lokale Speicher
+getrennt sein. Je Browser-Profil und lokale Adresse bleiben Rufzeichen und
+Statistik erhalten; gelöschte Browserdaten entfernen sie gegebenenfalls.
+
+NEU IN VERSION 1.1
+------------------
+- Oben "Spickzettel" anklicken. Ein kleines nichtmodales Fenster zeigt
+  Buchstaben und Morsezeichen, Zahlen oder Sonderzeichen. Es kann mit
+  Links/Rechts auf die andere Seite verschoben und geschlossen werden.
+  Die Auswahl, Position und Sichtbarkeit werden lokal gespeichert.
+- "Anleitung" öffnet das integrierte Handbuch direkt im Programm.
+  Die Kapitel sind offline lesbar. "PDF speichern" speichert die
+  integrierte, auf Version 1.7 aktualisierte PDF-Bedienungsanleitung.
+- "Info / Spende" enthält die Programmbeschreibung und den freiwilligen
+  Spendenhinweis von Alexander Gaisbauer mit der bereitgestellten IBAN.
+  Es gibt keine automatische Überweisung oder externe Zahlungsseite.
+- Der Trainer benötigt kein Internet. Alle Trainingsdaten, Morsezeichen,
+  die Anleitung und das PDF sind in Trainer.html enthalten, auch in der
+  daraus auf Windows erstellten EXE.
+- Ist noch ein alter EXE-Build vorhanden, beenden und Version 1.7 in einen
+  neuen Ordner entpacken. INSTALLIEREN.cmd oder STARTEN.cmd erstellt bei Bedarf die neue EXE;
+  wenn die Kompilierung scheitert, wird Trainer.html geöffnet. COM-Port-
+  Unterstützung erfordert weiterhin den Windows-Launcher.
+- Für QWERTZ: Die Belegung nutzt physische Tastencodes. KeyZ (DIT) ist
+  in der Regel die Y-Taste, KeyX ist X (DAH). Im Programm zuordenbar.
+
+SCHNELLSTART (Windows 11)
+------------------------
+1. Die ZIP-Datei vollständig entpacken, z. B. in Dokumente\OE5GTE_MORSE_TRAINER.
+   Nicht im ZIP-Vorschaufenster starten.
+2. STARTEN.cmd doppelklicken. Beim ersten Start versucht das Skript, mit dem
+   vorhandenen Windows-.NET-Framework-Compiler die EXE
+   OE5GTE_MORSE_TRAINER.exe zu erstellen und zu öffnen.
+   Windows 11 bringt .NET Framework 4.8 bzw. 4.8.1 mit. Ob der Compiler
+   auf deinem konkreten System vorhanden ist, wird beim Start geprüft.
+3. Der Trainer erscheint im Standardbrowser. Edge oder Chrome wird empfohlen.
+   Der C#-Launcher läuft lokal im Infobereich (System-Tray, ggf. unter ^).
+   Es ist kein Internetzugang, Konto, Administratorrecht oder Server außerhalb
+   deines PCs nötig. Das Fenster darf im Vordergrund bleiben.
+4. Zum Beenden im Trainer auf "Beenden" klicken oder das Symbol im
+   Infobereich mit der rechten Maustaste anklicken und "Beenden" auswählen.
+   Schließt du nur den Browser, bleibt der Launcher aktiv.
+
+Falls die EXE-Erstellung scheitert:
+- EXE_ERSTELLEN.cmd zeigt mögliche Compilerfehler an. Bitte die genaue
+  Fehlermeldung für die Fehlersuche notieren.
+- Trainer.html direkt per Doppelklick in Edge/Chrome öffnen. Hörtraining,
+  Gebetraining mit Tastatur/Maus und freie Übungen funktionieren als
+  eigenständige Offline-Webseite ohne Compiler. Browserzugriff auf
+  Gamepads/Audioeingänge ist dabei browserabhängig. COM benötigt den Launcher.
+- Keine Sicherheitseinstellungen oder Schutzsoftware abschalten.
+- Die EXE ist selbst erstellt, nicht digital signiert; Windows kann deshalb
+  einen Hinweis anzeigen. Der gesamte einsehbare Quellcode liegt bei.
+
+HÖREN (RX)
+-----------
+- "Hören (RX)" und Übungsart wählen. Die Koch-Methode beginnt mit K und M;
+  erhöhe die Anzahl der Zeichen schrittweise, zum Beispiel wenn du wiederholt
+  eine hohe Genauigkeit erreichst.
+- Wähle die Zeichengeschwindigkeit (5–60 WPM) und die effektive Geschwindigkeit
+  (mindestens 5 WPM, höchstens Zeichengeschwindigkeit). Farnsworth erhält
+  die schnellen Zeichen und verlängert Zeichen- und Wortpausen.
+- Mithörton 300–1200 Hz und Lautstärke einstellen; "Testton" ausprobieren.
+  Lautstärke anfangs niedrig einstellen und langsam erhöhen.
+- "Start" erzeugt einen neuen Text. Schreibe in das Eingabefeld, was du hörst.
+  Pause/Fortsetzen, Wiederholen und Stopp ändern nicht den Übungstext.
+- "Auswerten" vergleicht den erwarteten Text mit der Eingabe. Unterstriche
+  und farbig markierte Zeichen zeigen Abweichungen. Die Genauigkeit ist
+  100 * (1 - Levenshtein-Fehler / Sollzeichenanzahl), auf 0 % begrenzt.
+  Leerzeichen werden beim Zeichenvergleich nicht gewertet.
+- "Lösung anzeigen" verrät den Text. Solche Durchgänge werden anschließend
+  nicht als eigenständige Übung in der Statistik gespeichert.
+- Optional QRN-Rauschen bzw. QRM-Ton einschalten. Das sind synthetische
+  Übungsstörungen, keine realen Funkaufzeichnungen.
+- Eigenen Text oder TXT-Datei (UTF-8 empfohlen, max. 1000 Zeichen) laden.
+  Umlaute werden in AE/OE/UE umgewandelt; nicht unterstützte Zeichen entfernt.
+- QSO-Übungen sind kurze, frei erstellte Amateurfunk-Beispieltexte, keine
+  tatsächlichen Funkverbindungen.
+
+GEBEN (TX)
+-----------
+- "Geben (TX)" wählen, "Neue Übung" klicken. Den angezeigten Text morsen.
+- Standardtastatur: Z = DIT (Punkt), X = DAH (Strich). Andere Tasten sind in
+  den Einstellungen auswählbar. Bei Handtaste/Bug ist jeder der beiden
+  Kontakte ein einfacher Tastkontakt; kurz drücken = DIT, lang = DAH.
+- Alternativ DIT/DAH auf dem Bildschirm per Maus oder Touch gedrückt halten.
+- "Freies CW" zeigt den decodierten Text ohne Übungsvorgabe.
+- Wähle Handtaste, Einhebel, Iambic A, Iambic B, Ultimatic oder Bug.
+  Handtaste und mechanischer Bug werden anhand der tatsächlichen
+  Kontaktlängen decodiert. Bei den Paddle-Modi erzeugt der Software-Keyer
+  automatische Punkt-/Strichfolgen mit nominell 1:3-Längen und 1-Einheit-Pausen.
+- Bei Iambic A und B werden bei beiden gedrückten Kontakten abwechselnde
+  Elemente erzeugt. Die B-Implementierung ergänzt bei Squeeze-Loslassen
+  während des Elements ein Gegenelement. Ultimatic bevorzugt bei beiden
+  Kontakten die zuletzt betätigte Seite.
+- DIT/DAH vertauschen ist für physische Anschlüsse verfügbar. Bildschirmtasten
+  behalten ihre Beschriftung.
+- Beim Geben wartet der neue Lernmodus mindestens 650 ms auf das nächste
+  Element. Sehr entspannt wartet mindestens 1200 ms; Normales CW erkennt
+  Zeichen nach 2,5 DIT und Wörter nach 6,5 DIT. Die WPM dient weiterhin
+  als Referenz für Handtaste/Bug. Nicht erkannte Codes erscheinen als
+  Ersatzzeichen; alle Codes des gemeinsamen Zeichensatzes sind erlaubt.
+- Die Gebetiming-Anzeige enthält Mittelwerte der letzten 100 jeweiligen
+  Messungen für DIT/DAH und Abstände. WPM = 1200 / mittlere Dit-Zeit in ms
+  (DAH-Dauer durch 3 geteilt). Bei Paddle-Modi werden die Software-Zeitpunkte gemessen,
+  nicht die tatsächliche Latenz der Lautsprecherausgabe.
+- Auswertung nach Loslassen der Taste starten. Für vollständige Reaktion
+  soll das Fenster im Vordergrund bleiben; sichtbare Browser-Timer,
+  Audioverarbeitung und USB/COM-Polling haben betriebssystemabhängige Latenz.
+
+ANSCHLUSS – WICHTIG
+-------------------
+Ein passives Paddle ist ein Schalter, kein Audio-Eingabegerät.
+Ein PC-Lautsprecher-/Kopfhörerausgang ist ausschließlich für Tonausgabe.
+Ein passives Paddle nicht direkt an den Kopfhörer- oder Lautsprecherausgang,
+an die Mikrofonbuchse oder an einen RS232-Port anschließen.
+Verwende ein für deinen PC und deine Morsetaste vorgesehenes Interface.
+Spannungspegel, galvanische Trennung und Belegung müssen anhand der Anleitung
+des konkreten Interfaces geprüft werden. Keine Adapter sind hier enthalten.
+Der Software-Trainer allein ersetzt keine geeignete elektrische Beschaltung.
+
+A. USB-HID-TASTATUR (empfohlen, einfach)
+- Ein USB-Paddle-Interface verwenden, das beim Schließen/Öffnen der Kontakte
+  normale Tastatur-KeyDown-/KeyUp-Ereignisse erzeugt (z. B. Z und X).
+- USB verbinden, Eingang "Tastatur / USB-HID-Tastatur" auswählen.
+- Die konfigurierbaren DIT/DAH-Tasten passend zum Interface einstellen.
+  Die beiden Einstellungen müssen verschiedene Tasten sein.
+- Zuerst "Nur Anschlusstest" aktivieren und beide Kontakte einzeln prüfen.
+  Die beiden Kontaktfelder müssen nur dann grün werden, wenn gedrückt.
+- Geben wählen, Anschlusstest abschalten, Geschwindigkeit auswählen.
+
+B. USB-HID-GAMEPAD/JOYSTICK
+- Nur HID-Geräte, die sich gegenüber dem Browser als Gamepad/Joystick mit
+  Knopfereignissen ausweisen, werden unterstützt. Beliebige proprietäre
+  HID-Schnittstellen sind damit nicht automatisch kompatibel.
+- Eingang "USB HID – Gamepad/Joystick" wählen und am Gerät einen Knopf
+  betätigen; falls nötig "Geräte suchen".
+- Gerät, DIT-Knopf und DAH-Knopf auswählen (Nummerierung beginnt bei 0).
+- Über "Nur Anschlusstest" zunächst die Zuordnung prüfen.
+- Joystick-Achsen und HID-Rohreports werden nicht ausgewertet.
+
+C. COM-PORT / USB-RS232 (CTS/DSR)
+- Der Windows-Launcher muss über STARTEN.cmd laufen.
+- Nur einen passenden RS232-Paddle-Adapter oder ein Interface verwenden,
+  das aktive CTS-/DSR-Modemstatusleitungen bereitstellt. Ein serielles
+  Datenprotokoll (z. B. WinKeyer) ist nicht implementiert.
+- Das Programm liest CTS als DIT, DSR als DAH. RTS und DTR werden nicht
+  als Versorgung oder Ausgang verwendet (deaktiviert). Manche Adapter
+  benötigen daher ein anderes Interface. Kein direktes Kurzschließen von
+  RS232-Pins und kein Anschluss an unbekannte Logikpegel (TTL/RS232).
+- "COM / USB-RS232 (CTS/DSR)" auswählen. "Suchen" klicken; COM-Port aus
+  der Liste auswählen, "Verbinden" klicken.
+- "Nur Anschlusstest" einschalten. Falls im Ruhezustand beide Anzeigen
+  aktiv und gedrückt inaktiv sind, "Signal invertieren" verwenden.
+- Anschlusstest wieder abschalten, Gebetraining starten.
+- Bei falschen Signalen Adapter prüfen; das Programm misst keine
+  Spannungen. Mit "Trennen" wird die Schnittstelle freigegeben.
+
+D. MIKROFON / LINE-IN / USB-SOUNDKARTE
+- Benötigt einen geeigneten aktiven oder anderweitig elektrisch sicheren
+  Zweiton-Adapter, der bei DIT z. B. 1200 Hz und bei DAH z. B. 1800 Hz in
+  den AUDIOEINGANG einspeist. Er muss bei beiden Kontakten beide Träger
+  gleichzeitig liefern können. Keine reine passive Kontaktverbindung!
+  Die Signale müssen zum Mikrofon-/Line-Pegel des Eingangs passen.
+- Für kombinierte Headset-Buchsen (TRRS) ist ein passender Mikrofonadapter
+  und die korrekte Belegung nötig. Der Lautsprecherausgang dient weiterhin
+  zur Mithörtonausgabe.
+- "Audioadapter – Mikrofon/Line-in" auswählen. Aufnahmegerät auswählen,
+  "Aktivieren" klicken und Browserfreigabe erteilen. Windows 11 muss den
+  jeweiligen Eingang erlauben. Die Geräteliste kann vor Freigabe
+  eingeschränkte oder unbenannte Einträge anzeigen.
+- Tonfrequenzen des Adapters eintragen, mindestens 140 Hz Abstand.
+- "Nur Anschlusstest" aktivieren. "Ruhepegel messen" klicken; 2 Sekunden
+  nicht tasten. Beide DIT-/DAH-Pegel werden angezeigt. Den Schwellenwert
+  manuell anpassen, falls die Anzeigen im Ruhezustand aktiv sind oder
+  Kontaktbetätigungen nicht erkannt werden.
+- Einzeln DIT, DAH und gemeinsam beide Tasten prüfen. Möglichst keine
+  akustische Rückkopplung vom Computerlautsprecher in das Mikrofon.
+- Für Audioeingänge wird eine Tonerkennung verwendet, keine Widerstands-
+  oder Spannungsmessung. Die Audioverarbeitung kann spürbar verzögern,
+  insbesondere bei höheren WPM; für präzises Geben USB-HID bevorzugen.
+- "Trennen" beendet den Mikrofon-/Audiozugriff. Es werden keine
+  Aufnahmen gespeichert oder übertragen.
+
+STATISTIK & DATENSCHUTZ
+----------------------
+Ergebnisse und Einstellungen werden lokal im Browser-Profil gespeichert
+(localStorage). Sie bleiben normalerweise über Neustarts erhalten, solange
+derselbe Browser und dieselbe lokale Adresse verwendet werden; gelöschte
+Browserdaten/Privatmodus können sie entfernen. Der Launcher bevorzugt den
+lokalen Port 48325; ist dieser belegt, kann er einen anderen Port wählen,
+dessen Browser-Speicher getrennt ist. Je Rufzeichen nur die letzten 500 Auswertungen
+werden gespeichert. CSV-Export ist jederzeit möglich.
+Das Programm verbindet sich ausschließlich mit 127.0.0.1. Die Internet-
+verbindung ist nicht notwendig. Keine Telemetrie, keine Cloud-Anmeldung.
+
+DATEIEN / QUELLCODE
+-------------------
+STARTEN.cmd             Erstellt ggf. EXE und startet
+EXE_ERSTELLEN.cmd       EXE neu bauen
+Trainer.html            Gesamte lokale Oberfläche und Trainingslogik
+Trainer.cs              C#/.NET-Framework-Launcher und COM-Bridge
+SELBSTTEST.js           Optionaler Entwicklungs-Selbsttest (Node.js 18+)
+INSTALLIEREN.cmd       Installationsskript inkl. Desktop- und Startmenü-Symbol
+DEINSTALLIEREN.cmd     Deinstallation der Programmdateien und Symbole
+Trainer.ico            Eigenes CW-Programmsymbol
+ANLEITUNG.txt           Diese Anleitung
+TESTSTATUS.txt          Prüfstatus und offene Punkte
+
+Die EXE ist nicht im ZIP vorkompiliert. Der C#-Windows-Launcher wird auf
+deinem Windows-11-PC gebaut. Die Oberfläche ist eine lokale Webanwendung,
+keine native WinForms-Volloberfläche. Quellcode kann angepasst werden.
+
+TECHNISCHE REFERENZEN
+---------------------
+Microsoft: .NET Framework unter Windows
+https://learn.microsoft.com/de-de/dotnet/framework/install/on-windows-and-server
+Microsoft: Lesen des RS232-Modemstatus (CTS, DSR)
+https://learn.microsoft.com/de-de/windows/win32/api/winbase/nf-winbase-getcommmodemstatus
+MDN: Audio-Eingabe und erforderliche Freigabe
+https://developer.mozilla.org/docs/Web/API/MediaDevices/getUserMedia
+
+Viel Erfolg beim CW-Training! 73 de OE5GTE MORSE TRAINER

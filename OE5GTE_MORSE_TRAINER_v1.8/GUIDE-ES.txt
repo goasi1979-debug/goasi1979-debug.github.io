@@ -1,0 +1,25 @@
+﻿OE5GTE MORSE TRAINER · v1.8
+
+Inicio rápido
+Extrae todo el ZIP. Ejecuta INSTALLIEREN.cmd para instalar y crear un icono de escritorio. Si falta el compilador de .NET Framework, abre Trainer.html en Chrome/Edge o usa STARTEN.cmd; COM necesita el lanzador Windows. Cierra la versión anterior antes de actualizar. Usa Salir o el icono de la bandeja para cerrar el lanzador. No requiere internet ni permisos de administrador.
+
+Indicativo y ejercicios
+Introduce tu indicativo y pulsa Aplicar. Las estadísticas se guardan por indicativo en el navegador; vacío = perfil general. Hay 11 ejercicios: Koch, letras, números, mezcla, signos, todos los 54 caracteres, indicativos, indicativo propio, códigos Q, QSO de ejemplo y TXT UTF-8 propio (máx. 1000 caracteres). Los QSO de ejemplo son ficticios.
+
+RX 1 y RX 2
+RX 1: escucha, escribe cada carácter original una sola vez y evalúa. Mostrar solución impide guardar el progreso. RX 2 muestra carácter, código y LEDs sincronizados, sin evaluación. Repeticiones de 1–10 para todos los ejercicios; caracteres aleatorios 1–200. Iniciar aplica nuevos ajustes; Repetir conserva el texto y las repeticiones. Pausa, Continuar y Detener controlan el audio. Máximo 15 minutos. Koch comienza con K/M; añade caracteres gradualmente. Farnsworth alarga pausas, no elementos.
+
+TX y CW libre
+Selecciona TX, Nuevo ejercicio y transmite el objetivo. CW libre no tiene objetivo. Elige llave vertical, paddle simple, Iambic A/B, Ultimatic o Bug. Por defecto KeyZ (Y en QWERTZ) = DIT, KeyX = DAH. Asigna teclas físicas distintas o usa los botones en pantalla. Suelta y espera antes de evaluar. Pausa de aprendizaje ≥650 ms, relajada ≥1200 ms, normal 2,5 DIT. Confirmar carácter termina el código. A 20 WPM, DIT 60 ms y DAH 180 ms.
+
+Conexiones y seguridad
+No conectes un paddle pasivo directamente a RS232 ni a salidas de audio, auriculares o micrófono. Usa una interfaz adecuada. Se recomienda USB-HID teclado. Gamepad: botones desde 0, no ejes. COM requiere lanzador Windows; CTS=DIT, DSR=DAH, sin alimentación RTS/DTR ni protocolo WinKeyer. Usa prueba de conexión. Para audio, adaptador de dos tonos separados ≥140 Hz, p. ej. 1200/1800 Hz. Permite micrófono, mide reposo 2 s y prueba ambos contactos; desconecta después.
+
+Mapa y estadísticas
+Abre el mapa Morse en vivo para TX, CW libre y RX 2; RX 1 no revela soluciones. Sigue LEDs de punto/raya desde START. Invierte dirección, mueve ventana y consulta signos. Precisión por insertar/borrar/sustituir; espacios ignorados. Temporización no mide latencia real del audio. Hasta 500 resultados por indicativo, CSV disponible.
+
+Solución de problemas
+Comprueba tono de prueba, volumen, permisos y dispositivo. Verifica teclas, WPM y pausa. Para COM usa STARTEN.cmd y revisa el adaptador y administrador de dispositivos. No desactives seguridad. Solo conexión local 127.0.0.1; el audio no se guarda ni envía. Borrar datos del navegador puede eliminar estadísticas. PDF detallado original en alemán disponible.
+
+Versión 1.8
+Motor de entrenamiento de 1.7 sin cambios. El idioma se guarda localmente. Cambiarlo reinicia la ronda actual, conservando ajustes y resultados guardados. Instalador Windows y PDF original en alemán. Versión de desarrollo aún no compilada/probada con hardware real.

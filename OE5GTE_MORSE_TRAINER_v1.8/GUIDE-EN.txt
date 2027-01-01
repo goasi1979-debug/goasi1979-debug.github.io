@@ -1,0 +1,25 @@
+﻿OE5GTE MORSE TRAINER · v1.8
+
+Quick start
+Extract the whole ZIP. Run INSTALLIEREN.cmd to install locally and create a desktop shortcut. The Windows .NET Framework compiler is used to build the launcher. If it is unavailable, open Trainer.html directly in Chrome/Edge or use STARTEN.cmd; COM requires the launcher. Close the previous version before updating. To exit the launcher use Exit or its Windows tray icon. No internet or administrator rights are needed.
+
+Callsign and practice
+Enter your own callsign and Apply. Statistics are kept separately per callsign and in the local browser; empty means general profile. The 11 exercise types include Koch, letters/numbers, mixed, punctuation, all 54 characters, callsigns, own callsign, Q codes, sample QSO and UTF-8 TXT (max. 1000 characters). Sample QSOs are fictional.
+
+RX 1 and RX 2
+RX 1: listen, type each original character exactly once, then Score. Show answer prevents saving the round as progress. RX 2: listen and see the large character, code and synchronized LEDs; not a scored test. Repeats 1–10 apply to all exercises; random characters 1–200. Start applies new settings; Repeat uses the same text and repeat count. Pause/Resume and Stop control playback. Maximum round length 15 minutes. Koch starts K/M; gradually add learned characters. Farnsworth slows the gaps, not the elements.
+
+TX and free CW
+Choose TX, New exercise, then send the target; Free CW has no target. Choose straight key, single paddle, Iambic A/B, Ultimatic or Bug. KeyZ (QWERTZ Y) is DIT and KeyX DAH by default. Learn DIT/DAH to assign distinct physical keys, or use the on-screen pads. Release the key and wait before scoring. Learning pause is at least 650 ms, relaxed 1200 ms, normal 2.5 DIT; Confirm character flushes the current code. 20 WPM = DIT 60 ms, DAH 180 ms.
+
+Interfaces and safety
+Never connect a passive paddle directly to RS232, audio output, headphones or microphone; use an electrically suitable interface. USB-HID keyboard is recommended. Gamepad supports buttons (zero-based), not axes. COM through Windows launcher: CTS=DIT, DSR=DAH; no RTS/DTR power or WinKeyer protocol. Use connection test, check each contact, invert or swap only if needed. Audio input requires a suitable two-tone adapter, e.g. 1200/1800 Hz separated by at least 140 Hz. Enable microphone only on request, measure idle for 2 seconds, test DIT/DAH separately and together. Disconnect after use.
+
+Live chart and evaluation
+Open Live Morse chart for TX/free and RX 2; RX 1 never reveals the answer. Follow round dot and long dash LEDs from START. Flip orientation or move the window, use the reference for numbers/punctuation. Accuracy uses insert/delete/substitute errors, ignores spaces. Sending timing measures software or mechanical duration, not actual audio latency. Export statistics as CSV; up to 500 scores per callsign locally.
+
+Troubleshooting and privacy
+Use Test tone and Windows volume; verify browser audio permissions and device. Confirm key mapping, WPM and decoding pause. COM unavailable: use STARTEN.cmd and check adapter/Device Manager. Do not disable security software. Trainer uses local 127.0.0.1 only; audio is not stored or transmitted. Clearing browser data may erase settings and scores. The detailed original German PDF remains available.
+
+Version 1.8
+The training engine is unchanged from 1.7. Language choice is saved locally. Changing language reloads the interface and ends the current round, but does not intentionally delete settings or saved statistics. Windows installer and original German PDF remain German. This development version has not yet been compiled/tested with real Windows hardware.

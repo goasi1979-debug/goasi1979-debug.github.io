@@ -1,0 +1,13 @@
+@echo off
+setlocal DisableDelayedExpansion
+title OE5GTE MORSE TRAINER - Deinstallation
+echo.
+echo Der installierte Trainer, seine Desktop- und Startmenue-Symbole
+echo werden entfernt. Deine Lernstatistiken im Browser bleiben erhalten.
+echo Bitte den Trainer zuvor ueber Beenden bzw. im Infobereich beenden.
+choice /C JN /N /M "Jetzt deinstallieren? [J/N]: "
+if errorlevel 2 exit /b 0
+if not defined LOCALAPPDATA exit /b 1
+set "OE5GTE_DEST=%LOCALAPPDATA%\Programs\OE5GTE_MORSE_TRAINER"
+cd /d "%TEMP%"
+powershell.exe -NoProfile -Command "$ErrorActionPreference='Stop'; try { $d=$env:OE5GTE_DEST; $desktop=[Environment]::GetFolderPath('DesktopDirectory'); $programs=[Environment]::GetFolderPath('Programs'); if(-not $desktop -or -not $programs){throw 'Windows-Ordner nicht gefunden'}; $m=Join-Path $programs 'OE5GTE MORSE TRAINER'; $files=@('OE5GTE_MORSE_TRAINER.exe','Trainer.html','Trainer.cs','Trainer.ico','STARTEN.cmd','EXE_ERSTELLEN.cmd','INSTALLIEREN.cmd','ANLEITUNG.txt','TESTSTATUS.txt','SELBSTTEST.js','SPRACH_TEST.js','OE5GTE_MORSE_TRAINER_Bedienungsanleitung_v1.7.pdf','.build-v1.8','.build-v1.7','GUIDE-EN.txt','GUIDE-ES.txt','GUIDE-ZH.txt','GUIDE-HI.txt','GUIDE-AR.txt','OE5GTE_MORSE_TRAINER_Bedienungsanleitung_v1.6.pdf','.build-v1.6','.build-v1.5','OE5GTE_MORSE_TRAINER_Bedienungsanleitung_v1.5.pdf','.build-v1.4','OE5GTE_MORSE_TRAINER_Bedienungsanleitung_v1.4.pdf','.build-v1.3','OE5GTE_MORSE_TRAINER_Bedienungsanleitung_v1.3.pdf','.build-v1.2','.build-v1.1','OE5GTE_MORSE_TRAINER_Bedienungsanleitung_v1.2.pdf','OE5GTE_MORSE_TRAINER_Bedienungsanleitung_v1.1.pdf'); foreach($f in $files){$p=Join-Path $d $f; if(Test-Path -LiteralPath $p){Remove-Item -LiteralPath $p -Force}}; foreach($p in @((Join-Path $desktop 'OE5GTE MORSE TRAINER.lnk'),(Join-Path $m 'OE5GTE MORSE TRAINER.lnk'),(Join-Path $m 'OE5GTE MORSE TRAINER deinstallieren.lnk'))){if(Test-Path -LiteralPath $p){Remove-Item -LiteralPath $p -Force}}; if((Test-Path -LiteralPath $m) -and @(Get-ChildItem -LiteralPath $m -Force).Count -eq 0){Remove-Item -LiteralPath $m}; $self=Join-Path $d 'DEINSTALLIEREN.cmd'; if(Test-Path -LiteralPath $self){Remove-Item -LiteralPath $self -Force}; if((Test-Path -LiteralPath $d) -and @(Get-ChildItem -LiteralPath $d -Force).Count -eq 0){Remove-Item -LiteralPath $d}; Write-Host 'Deinstallation abgeschlossen. Andere Dateien und Browserdaten wurden nicht geloescht.'; Read-Host 'Enter zum Schliessen' | Out-Null } catch { Write-Host ('Deinstallation nicht abgeschlossen: '+$_.Exception.Message); Write-Host 'Bitte den Trainer beenden und erneut versuchen.'; Read-Host 'Enter zum Schliessen' | Out-Null; exit 1 }"

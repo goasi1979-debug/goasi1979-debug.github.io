@@ -1,0 +1,84 @@
+WETTERSTATION MESHCOM PLUS V5 – OE5GTE
+Öffentliche Nachbau-Fassung | 02.01.2027
+============================================================
+
+FUNKTIONEN
+ESP8266-Wetterstation mit lokalem OLED-Display und mobiler Weboberfläche.
+DHT11 misst Temperatur und Feuchte, BMP180/085 den Luftdruck, BH1750
+die Beleuchtungsstärke in Lux. Über Open-Meteo werden aktuelle Modelldaten
+und eine 3-Tage-Vorhersage per HTTPS mit Zertifikatsprüfung geholt.
+Ein vorhandener MeshCom-Node, z. B. LilyGO T-Beam, wird über das lokale
+WLAN via EXTUDP (UDP 1799) verbunden. Eigene Node-Telemetrie wird gelesen;
+bei fehlenden/veralteten Daten werden geeignete lokale Messwerte als
+Stationswerte gekennzeichnet. Die Station sendet bis zu zwei Chat-Meldungen
+(Messwerte und Prognose) mit ca. 35 s Abstand und maximal 149 UTF-8-Bytes
+je Nachricht, wenn die Daten vorliegen. Sendungen sind optional.
+
+BAUTEILE / PINS DES VORHANDENEN AUFBAUS
+- ESP8266 NodeMCU-kompatibles Board (Arduino Board NodeMCU 1.0 / ESP-12E).
+- SSD1306 OLED 128 x 64: SDA D6, SCL D5.
+- BMP180/GY-68 bzw. BMP085-kompatibler Sensor und BH1750/GY-30:
+  gemeinsamer I2C-Bus SDA D2, SCL D1.
+- DHT11: Daten D7; übliche Pull-up-Beschaltung je nach Modul.
+- Gemeinsame Masse, geeignete 3,3-V-kompatible Module/Signalpegel und
+  stabile USB-Versorgung. Pinbezeichnungen und Versorgung des eigenen
+  Boards vor Anschluss verifizieren; keine 5-V-Logik am ESP8266.
+- Optional vorhandener MeshCom-Node (z. B. LilyGO T-Beam V1.2) im selben
+  erreichbaren WLAN. Der T-Beam wird NICHT mit diesem Sketch geflasht.
+
+INSTALLATION
+1. ZIP ganz entpacken; alle .h-Dateien müssen im Sketchordner neben
+   Wetterstation_MeshCom_Plus.ino bleiben. Arduino IDE installieren,
+   ESP8266-Boardpaket und Bibliotheken Adafruit GFX, Adafruit SSD1306,
+   Adafruit BMP085, DHT sensor library, BH1750 und ArduinoJson 7.
+2. WLAN.h öffnen. Eigenen WLAN-Namen, WLAN-Passwort, ein individuelles
+   mindestens 12 Zeichen langes Admin-Passwort (auch Setup-WLAN-Passwort),
+   Standort/Koordinaten, eigenes Node-Rufzeichen mit SSID, Node-IP und
+   gewünschtes Nachrichtenziel eintragen. Platzhalter nicht verwenden!
+   USER_CONFIGURED auf 1 setzen. Zugangsdaten lokal behalten.
+3. Nur den ESP8266 via USB verbinden. Board NodeMCU 1.0 (ESP-12E Module),
+   den tatsächlichen COM-Port und geeignete Flash-/LittleFS-Aufteilung wählen.
+   Erst überprüfen/kompilieren, dann hochladen. Bei bestehender Installation
+   vorher sichern; alte LittleFS-Einstellungen können Code-Defaults
+   überschreiben. Nicht blind den Flash löschen.
+4. IP-Adresse vom OLED/seriellen Monitor (115200 Baud) ablesen und im
+   Browser im selben lokalen WLAN öffnen. Benutzer admin, dein eigenes
+   ADMIN_PASSWORD. Falls WLAN fehlschlägt, verbindet sich die Station nach
+   ca. 30 s als Wetterstation-Setup (dein Admin-Passwort), http://192.168.4.1/.
+   Nach erfolgreicher Einrichtung wird das Setup-WLAN beendet.
+5. Weboberfläche prüfen: lokale Sensorwerte, Wetter-HTTPS-Status, Standort
+   und 3-Tage-Prognose. Zeitzonen/Sendefenster dieser Version: Europe/Vienna.
+   Datenmodell: Open-Meteo, https://open-meteo.com/ – Vorhersagen sind
+   Modellwerte, nicht Messwerte des eigenen Sensors.
+
+MESHCOM EINRICHTEN
+1. Im Webmenü Node-IP und Nachrichtenziel (eigene Gruppe oder Rufzeichen)
+   kontrollieren. MeshCom UDP und Automatik sind bei frischer Einrichtung
+   AUS. Automatik zunächst AUS lassen; vorhandene Einstellungen prüfen.
+2. In der MeshCom-App am eigenen Node EXTUDP auf die IP der Wetterstation
+   einstellen, UDP 1799 und Enable aktivieren; NICHT die Node-IP als Ziel.
+   Vorhandene EXTUDP-Konfiguration vorher sichern.
+3. In der Station MeshCom UDP einschalten und speichern. Auf UDP-Zähler
+   und eigene Telemetrie warten. Die Node-Telemetrie ist nur lesend; keine
+   Node-Firmware, Sensoreinstellungen oder Telemetriedaten werden geschrieben.
+4. Vorschau kontrollieren und „Jetzt an MeshCom senden“ manuell testen.
+   Tatsächlichen Empfang in der gewählten Gruppe prüfen. Ein gesendetes
+   UDP-Paket oder Node-Echo allein ist keine Funk-Zustellbestätigung.
+5. Erst nach erfolgreichem Test Automatik optional aktivieren: Intervall
+   15–1440 Minuten (180 empfohlen) oder feste Uhrzeiten 07:00, 12:00, 18:00
+   österreichischer Zeit (5-min-Fenster). Netzbelastung beachten und keine
+   unnötigen Testsendungen bzw. Rundrufe verursachen.
+
+SICHERHEIT / STAND
+Lokales HTTP/UDP nur im vertrauenswürdigen privaten WLAN; keine
+Portweiterleitung ins Internet. Wetter-HTTPS bleibt zertifikatsgeprüft.
+Die ursprüngliche V4 wurde laut Projektanleitung am 16.12.2026 auf
+ESP8266 und T-Beam mit Weboberfläche, Wetterabruf und MeshCom getestet.
+V5 sowie diese öffentliche Konfigurationsfassung sind noch nicht mit
+Arduino IDE kompiliert oder auf Hardware geprüft. Kein vorgefertigtes
+Firmware-Binary. Bei Problemen zunächst Sensoren, WLAN, Uhrzeit und
+Wetter-HTTPS prüfen. Der gestufte Start und der sichere Modus bleiben
+erhalten; bei einem Neustart im sicheren Modus ist Automatik aus.
+Dokumentation EXTUDP: https://icssw.org/udp-schnittstelle-fuer-externe-client-software/
+
+73 de OE5GTE – Alexander

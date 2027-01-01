@@ -1,0 +1,54 @@
+WWA CO-PILOT DELUXE by OE5GTE · Windows 11 · 0.12
+================================================
+
+VERSION 0.12 – NATIONAL RANKING
+Select both saved ranking files with Ctrl in Load ranking HTML. A national
+file opened with Load HamAward HTML also imports only ranking data, not QSO
+marks. With a selected country, Open ranking offers world or national pages.
+Direct online requests are optional; use permitted access only. HTTP
+401/403/429 stops them automatically. Startup remains offline.
+
+VERSION 0.11 – RANK-ONLY BROWSER IMPORT
+Open the official ranking, save the world Mixed page as HTML only (Ctrl+S),
+then choose Load ranking HTML under My QSOs. Repeat for the national ranking.
+The validated score, rank and QSO total are cached locally, labelled HTML,
+with the file timestamp; they survive restarts. Import manually to update.
+QSO marks are not changed. Direct HamAward requests remain off by default.
+
+VERSION 0.10 – SEPARATE HAMAWARD ONLINE PAUSE
+Direct HamAward requests start OFF. HTTP 401, 403 or 429 stop all further
+HamAward requests, including calendar, ranking and QSOs. Enable the separate
+online checkbox only when access is authorized by HamAward. Other DX cluster
+feeds and verified QSO marks remain available. Load a saved world Mixed HTML
+page with the existing HTML import. The imported ranking is a saved snapshot,
+not live; national ranking requires a valid live response or separate saved national ranking.
+
+VERSION 0.9 – SINGLE-SNAPSHOT SYNC / HTML IMPORT
+The public QSO search page is checked first. Its matrix and official rank are verified together, avoiding a time gap between requests. Existing verified v0.8 records and manual/ADIF data are preserved. If live sync fails, save the Mixed world-ranking page in your browser (Ctrl+S, HTML only), then My QSOs > Load HamAward HTML. The program validates the callsign, award and QSO counts. On day 1 confirmed combinations are marked; later days use only a cumulative baseline. The rank is explicitly labeled as a saved snapshot, not live. Live sync continues if enabled. National rank is fetched online. Save diagnostics exports public response data and errors, not cookies or passwords. Share only if needed for troubleshooting.
+
+
+UPDATE 0.8 – VERIFIED SYNC
+Old v0.7 automatic marks are kept on disk but excluded from the new log. Manual and ADIF records remain. Re-enable Check HamAward automatically if disabled. On the first award day verified confirmations rebuild the log. Matrix counts must match independently retrieved official score counts; errors or contradictions leave the log unchanged. Previously retrieved ranking values are retained with a last-update warning. Resync HamAward backs up the new automatic log and resets only those marks. After day 1 exact dates of earlier QSOs cannot be reconstructed; use ADIF for dated records. QSO-Test.cmd contains additional regression tests.
+
+
+FIRST START / LANGUAGE
+Close the previous version, extract the complete ZIP into a permanent folder and double-click Start.cmd. No Python, Arduino or administrator rights are needed. Windows builds WWA-Copilot.exe locally. The existing desktop shortcut is updated and can be used for future starts.
+Choose your language in the Language box at the top right. The program reopens automatically in that language, retaining your callsign, country, filters and stored QSOs. Click the callsign button at the top to open Sources / test. Enter your own amateur radio callsign and click Save & start Telnet. It is not preset to the developer's callsign.
+
+LIVE SPOTS
+HamQTH (HTTPS), DXFun, ÖVSV and G1FEF retrieve DX reports automatically. Select sources in Sources / test; the latest general reports and connection status appear there. Telnet requires your callsign and is unencrypted. Live spots displays WWA activators, frequency in kHz, band, mode, age, source and original cluster comment. Select multiple modes or one band. Enable the sound alert if desired. Reports up to 10 minutes old are fresh, up to 60 minutes remain visible; a report is not proof of QRV. * marks a guessed mode, which must be checked before transmitting. Demo is fictional and never changes real QSO records.
+
+CONFIRMED QSOs
+My QSOs: Check HamAward automatically is enabled by default. Every two minutes the public HamAward QSO matrix is checked using your callsign. A confirmed combination is activator + band + mode, not the entire station. Keep Hide worked today selected in Live spots. At 00:00 UTC, yesterday's marks expire from the filter; other bands and modes remain available. History is kept locally.
+IMPORTANT: HamAward's public matrix contains cumulative counts, not individual QSO dates. On the first award day, all confirmations belong to that UTC day. After the first day, new counts between same-day requests can be assigned only to the UTC retrieval day; late uploads may belong to another day. Changes across midnight are not assigned automatically. Disable the retrieval-day filter in My QSOs if exact dates are required. Manual marking and ADIF import remain available. They are local records, not official confirmations. Unknown digital modes are not treated as FT8 or FT4. QSO marks persist across restarts. Automatic confirmation is separated by callsign and award.
+
+POINTS / RANKS
+The top bar displays official points, worldwide rank, national rank and valid QSOs. Updated every two minutes. Choose Auto, Mixed, SSB, CW or DIGI. Mixed requires at least one valid contact in each of SSB, CW and DIGI. Auto uses the actual category returned by HamAward. Select your country or leave Auto (HamAward); the ranking must match the country/entity that HamAward assigns to your callsign. Missing ranks display a dash. If your country does not match, correct the choice; a false rank is never shown. Open ranking takes you to the official website. Award points do not reset at midnight.
+
+AUTOMATIC EVENT CALENDAR
+The official list at https://hamaward.cloud/awards is checked at startup and every 30 minutes. Published WWA January, Sprint, Young Ladies WWA and Youth WWA events are detected by official ID, name and dates. The active event appears in the header and its activators are refreshed from the QSO matrix. If two awards overlap, the one with the later start is selected. Future awards can only be recognized once listed publicly. Data updates are automatic; programs are not silently installed. If HamAward changes its public HTML, a new software version may be necessary. If a data source is unavailable, the program displays the error and retains saved marks.
+
+INFO & DONATION
+Free to use. Thank you to all amateur radio friends! Voluntary support: Alexander Gaisbauer (OE5GTE), IBAN AT11 1506 2009 3105 1387. The program never initiates a payment. Vy 73!
+
+International radio codes, callsigns, frequencies and original DX comments are not translated. Windows system dialogs/errors can follow the Windows language. The German detailed manual remains included as Anleitung.txt.
